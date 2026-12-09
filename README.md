@@ -20,7 +20,7 @@ Aplicación de consola en Python para registrar gastos cotidianos, consultar el 
 
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/[usuario-github]/[nombre-del-repositorio].git
+   git clone https://github.com/DavidC027/control-gastos-estudiantiles.git
    ```
 2. Entra a la carpeta del proyecto:
    ```bash
