@@ -1,2 +1,0 @@
-Cuando esté lista, guarda aquí la ficha final exportada como ficha_proyecto.pdf.
-Antes de entregarla, completa la fecha, el enlace público del repositorio y los enlaces reales al Issue y a los Pull Requests.
