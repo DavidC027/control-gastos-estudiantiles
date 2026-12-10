@@ -1,1 +1,13 @@
+CONFIG_FILE = PROJECT_ROOT / "data" / "config.json"
 
+def load_budget():
+    try:
+        with CONFIG_FILE.open("r", encoding="utf-8") as f:
+            return json.load(f).get("budget")
+    except (OSError, json.JSONDecodeError):
+        return None
+
+def save_budget(budget):
+    CONFIG_FILE.parent.mkdir(parents=True, exist_ok=True)
+    with CONFIG_FILE.open("w", encoding="utf-8") as f:
+        json.dump({"budget": budget}, f)
